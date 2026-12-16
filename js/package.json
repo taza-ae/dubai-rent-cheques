@@ -1,0 +1,15 @@
+{
+  "name": "dubai-rent-cheques",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dubai rent cheque schedules and UAE dirham amounts in English and Arabic words. Not published to npm: use it from this repository.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "author": "Taza (https://taza.ae)",
+  "homepage": "https://github.com/taza-ae/dubai-rent-cheques"
+}

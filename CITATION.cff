@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-rent-cheques. If you use this library or its test files in research, please cite it as below."
+type: software
+title: "dubai-rent-cheques: Dubai rent cheque dates, amounts and words in English and Arabic"
+abstract: >-
+  Python and JavaScript libraries, with identical output, that split a Dubai rent into 1 to 12 cheques with exact
+  amounts, month-end and weekend handling, CSV and iCalendar export, and write UAE dirham and fils amounts in English
+  and Arabic words following Arabic number-noun grammar (gender polarity, duals in construct, plural after 3-10,
+  accusative after 11-99). Includes a test file of 3,360 amounts in words for checking other libraries, hand-checked
+  cases with grammar sources, a browser page that sends nothing, and sourced facts on cheques in UAE tenancies.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://github.com/taza-ae/dubai-rent-cheques"
+repository-code: "https://github.com/taza-ae/dubai-rent-cheques"
+license: MIT
+keywords:
+  - Dubai
+  - UAE
+  - rent
+  - cheque
+  - dirham
+  - Arabic
+  - tafqit
+  - amount in words
+  - number to words
+  - tenancy

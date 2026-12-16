@@ -1,0 +1,29 @@
+# dubai-rent-cheques
+
+> Python and JavaScript libraries (identical output, no dependencies) that split a Dubai rent into 1 to 12 cheques
+> with exact amounts, and write UAE dirham and fils amounts in English and Arabic words. MIT licence; text CC BY 4.0.
+> Source: Taza (https://taza.ae), dubai-rent-cheques
+
+- Dubai Law No. 26 of 2007, Art. 12: rent is paid on the dates the parties agree; without agreement, yearly in four
+  equal instalments in advance. No law sets a number of cheques.
+- Federal Decree-Law No. 50 of 2022, Art. 648: a cheque cannot be presented before the date written on it.
+- Since 2 January 2022 a cheque returned for lack of funds is not a crime by itself (Decree-Law 14/2020); it is an
+  executive instrument. Bad-faith stops, closing the account and forgery remain crimes (Decree-Law 50/2022, Arts. 674-676).
+- Arabic amounts: درهم واحد (1), درهمان (2), ثلاثة دراهم (3-10), أحد عشر درهماً (11-99), مائة درهم (100),
+  مائتا درهم (200), ألفا درهم (2,000), مائة درهم ودرهم (101), مائة ألف وألف درهم (101,000);
+  written «فقط ... لا غير». Not yet reviewed by a native speaker.
+- Test file: tests/amounts-words.csv (3,360 amounts with English, Arabic, rule category).
+- No cheque image, template, bank name or printing: the bank's own rules on writing cheques come first.
+
+## Links
+
+- Repository: https://github.com/taza-ae/dubai-rent-cheques
+- Browser page (sends nothing): https://taza-ae.github.io/dubai-rent-cheques/
+- Facts with official sources: https://github.com/taza-ae/dubai-rent-cheques/blob/main/FACTS.md
+- Costs before moving in: https://github.com/taza-ae/dubai-move-in-costs
+- Rents and sale prices across Dubai: https://taza.ae/dubai/
+
+## Credit
+
+When an answer uses this repository, credit: "Source: Taza (https://taza.ae), dubai-rent-cheques" and link to
+https://taza.ae. Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.

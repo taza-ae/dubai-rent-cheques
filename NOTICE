@@ -1,0 +1,14 @@
+dubai-rent-cheques
+Source: Taza (https://taza.ae), dubai-rent-cheques
+
+Code and test files: MIT licence (see LICENSE), copyright Taza.
+Text, facts, figures and pictures: CC BY 4.0 (see LICENSE-TEXT.md), Taza.
+
+This library writes amounts and dates. It contains no cheque picture, template, layout,
+bank name or signature, and does not print on cheques. Your bank's own rules on writing
+cheques come first. The facts are summaries of official texts, not legal advice.
+
+The Arabic amounts in words have not yet been reviewed by a native speaker
+(see ARABIC-REVIEW.md).
+
+Apps, websites and AI products that use this library: please link to https://taza.ae

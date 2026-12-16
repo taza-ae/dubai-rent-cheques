@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d">
+<style>
+.bg{fill:#ffffff}.ink{fill:#12233a}.mut{fill:#5a6b7e}.grid{stroke:#dde4ec}.base{stroke:#9fb1c3}
+.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.ar{font-family:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif}
+.c1{fill:#10305a}.c2{fill:#0d7f86}.c3{fill:#7fd6c2}.c4{fill:#e8b64a}.c5{fill:#ef5a2a}.c6{fill:#b9c6d3}
+.lt{fill:#ffffff}.dk{fill:#12233a}
+@media (prefers-color-scheme:dark){.bg{fill:#0b1a2c}.ink{fill:#e7eef5}.mut{fill:#9fb1c3}.grid{stroke:#2a3d52}
+.base{stroke:#5a6b7e}.c1{fill:#5d8fd0}.c6{fill:#3a5068}}
+</style>
+<title id="t">One year of rent of AED 120,000 paid in 1, 2, 3, 4, 6 or 12 cheques</title>
+<desc id="d">Each row is one way to split the rent. Each dot is a cheque, placed at the start of the months it pays for; its size and label show the amount. All amounts add up to AED 120,000.</desc>
+<rect class="bg" width="900" height="500"/>
+<text class="t ink" x="24" y="38" font-size="22" font-weight="700">One year of rent, AED 120,000, in 1 to 12 cheques</text>
+<text class="t mut" x="24" y="62" font-size="14">Each dot is a cheque at the start of the months it pays for. The amounts add up exactly.</text>
+<line class="grid" x1="150.0" y1="86" x2="150.0" y2="418" stroke-width="1"/>
+<text class="t mut" x="179.6" y="440" font-size="12" text-anchor="middle">1</text>
+<line class="grid" x1="209.2" y1="86" x2="209.2" y2="418" stroke-width="1"/>
+<text class="t mut" x="238.8" y="440" font-size="12" text-anchor="middle">2</text>
+<line class="grid" x1="268.3" y1="86" x2="268.3" y2="418" stroke-width="1"/>
+<text class="t mut" x="297.9" y="440" font-size="12" text-anchor="middle">3</text>
+<line class="grid" x1="327.5" y1="86" x2="327.5" y2="418" stroke-width="1"/>
+<text class="t mut" x="357.1" y="440" font-size="12" text-anchor="middle">4</text>
+<line class="grid" x1="386.7" y1="86" x2="386.7" y2="418" stroke-width="1"/>
+<text class="t mut" x="416.2" y="440" font-size="12" text-anchor="middle">5</text>
+<line class="grid" x1="445.8" y1="86" x2="445.8" y2="418" stroke-width="1"/>
+<text class="t mut" x="475.4" y="440" font-size="12" text-anchor="middle">6</text>
+<line class="grid" x1="505.0" y1="86" x2="505.0" y2="418" stroke-width="1"/>
+<text class="t mut" x="534.6" y="440" font-size="12" text-anchor="middle">7</text>
+<line class="grid" x1="564.2" y1="86" x2="564.2" y2="418" stroke-width="1"/>
+<text class="t mut" x="593.8" y="440" font-size="12" text-anchor="middle">8</text>
+<line class="grid" x1="623.3" y1="86" x2="623.3" y2="418" stroke-width="1"/>
+<text class="t mut" x="652.9" y="440" font-size="12" text-anchor="middle">9</text>
+<line class="grid" x1="682.5" y1="86" x2="682.5" y2="418" stroke-width="1"/>
+<text class="t mut" x="712.1" y="440" font-size="12" text-anchor="middle">10</text>
+<line class="grid" x1="741.7" y1="86" x2="741.7" y2="418" stroke-width="1"/>
+<text class="t mut" x="771.2" y="440" font-size="12" text-anchor="middle">11</text>
+<line class="grid" x1="800.8" y1="86" x2="800.8" y2="418" stroke-width="1"/>
+<text class="t mut" x="830.4" y="440" font-size="12" text-anchor="middle">12</text>
+<line class="grid" x1="860.0" y1="86" x2="860.0" y2="418" stroke-width="1"/>
+<text class="t mut" x="505.0" y="462" font-size="13" text-anchor="middle">Month of the tenancy</text>
+<text class="t ink" x="132" y="119" font-size="15" font-weight="600" text-anchor="end">1 cheque</text>
+<line class="base" x1="150" y1="114" x2="860" y2="114" stroke-width="1.5"/>
+<circle class="c2" cx="150.0" cy="114" r="18.0"/>
+<text class="t ink" x="173.0" y="108" font-size="12">120k</text>
+<text class="t ink" x="132" y="175" font-size="15" font-weight="600" text-anchor="end">2 cheques</text>
+<line class="base" x1="150" y1="170" x2="860" y2="170" stroke-width="1.5"/>
+<circle class="c2" cx="150.0" cy="170" r="13.9"/>
+<text class="t ink" x="168.9" y="164" font-size="12">60k</text>
+<circle class="c2" cx="505.0" cy="170" r="13.9"/>
+<text class="t ink" x="523.9" y="164" font-size="12">60k</text>
+<text class="t ink" x="132" y="231" font-size="15" font-weight="600" text-anchor="end">3 cheques</text>
+<line class="base" x1="150" y1="226" x2="860" y2="226" stroke-width="1.5"/>
+<circle class="c2" cx="150.0" cy="226" r="12.1"/>
+<text class="t ink" x="167.1" y="220" font-size="12">40k</text>
+<circle class="c2" cx="386.7" cy="226" r="12.1"/>
+<text class="t ink" x="403.7" y="220" font-size="12">40k</text>
+<circle class="c2" cx="623.3" cy="226" r="12.1"/>
+<text class="t ink" x="640.4" y="220" font-size="12">40k</text>
+<text class="t ink" x="132" y="287" font-size="15" font-weight="600" text-anchor="end">4 cheques</text>
+<line class="base" x1="150" y1="282" x2="860" y2="282" stroke-width="1.5"/>
+<circle class="c2" cx="150.0" cy="282" r="11.0"/>
+<text class="t ink" x="166.0" y="276" font-size="12">30k</text>
+<circle class="c2" cx="327.5" cy="282" r="11.0"/>
+<text class="t ink" x="343.5" y="276" font-size="12">30k</text>
+<circle class="c2" cx="505.0" cy="282" r="11.0"/>
+<text class="t ink" x="521.0" y="276" font-size="12">30k</text>
+<circle class="c2" cx="682.5" cy="282" r="11.0"/>
+<text class="t ink" x="698.5" y="276" font-size="12">30k</text>
+<text class="t ink" x="132" y="343" font-size="15" font-weight="600" text-anchor="end">6 cheques</text>
+<line class="base" x1="150" y1="338" x2="860" y2="338" stroke-width="1.5"/>
+<circle class="c2" cx="150.0" cy="338" r="9.7"/>
+<text class="t ink" x="164.7" y="332" font-size="12">20k</text>
+<circle class="c2" cx="268.3" cy="338" r="9.7"/>
+<text class="t ink" x="283.0" y="332" font-size="12">20k</text>
+<circle class="c2" cx="386.7" cy="338" r="9.7"/>
+<text class="t ink" x="401.4" y="332" font-size="12">20k</text>
+<circle class="c2" cx="505.0" cy="338" r="9.7"/>
+<text class="t ink" x="519.7" y="332" font-size="12">20k</text>
+<circle class="c2" cx="623.3" cy="338" r="9.7"/>
+<text class="t ink" x="638.0" y="332" font-size="12">20k</text>
+<circle class="c2" cx="741.7" cy="338" r="9.7"/>
+<text class="t ink" x="756.4" y="332" font-size="12">20k</text>
+<text class="t ink" x="132" y="399" font-size="15" font-weight="600" text-anchor="end">12 cheques</text>
+<line class="base" x1="150" y1="394" x2="860" y2="394" stroke-width="1.5"/>
+<circle class="c2" cx="150.0" cy="394" r="8.0"/>
+<text class="t ink" x="163.0" y="388" font-size="12">10k</text>
+<circle class="c2" cx="209.2" cy="394" r="8.0"/>
+<circle class="c2" cx="268.3" cy="394" r="8.0"/>
+<circle class="c2" cx="327.5" cy="394" r="8.0"/>
+<circle class="c2" cx="386.7" cy="394" r="8.0"/>
+<circle class="c2" cx="445.8" cy="394" r="8.0"/>
+<circle class="c2" cx="505.0" cy="394" r="8.0"/>
+<circle class="c2" cx="564.2" cy="394" r="8.0"/>
+<circle class="c2" cx="623.3" cy="394" r="8.0"/>
+<circle class="c2" cx="682.5" cy="394" r="8.0"/>
+<circle class="c2" cx="741.7" cy="394" r="8.0"/>
+<circle class="c2" cx="800.8" cy="394" r="8.0"/>
+<text class="t mut" x="24" y="484" font-size="12">Source: Taza (https://taza.ae), dubai-rent-cheques. CC BY 4.0. Computed with the library in this repository.</text>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "title": "dubai-rent-cheques: Dubai rent cheque dates, amounts and words in English and Arabic",
+  "description": "Python and JavaScript libraries with identical output that split a Dubai rent into 1 to 12 cheques with exact amounts and write UAE dirham amounts in English and Arabic words, plus a 3,360-amount test file for other libraries and sourced facts on cheques in UAE tenancies. The Arabic is not yet reviewed by a native speaker. Source: Taza (https://taza.ae), dubai-rent-cheques.",
+  "upload_type": "software",
+  "creators": [{"name": "Taza"}],
+  "license": "MIT",
+  "keywords": ["Dubai", "UAE", "rent", "cheque", "dirham", "Arabic", "tafqit", "amount in words", "number to words"],
+  "related_identifiers": [{"identifier": "https://taza.ae/", "relation": "isSupplementTo", "scheme": "url"}]
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Dubai rent cheques: dates, amounts and words in English and Arabic · Taza</title>
+<meta name="description" content="Split a Dubai rent into 1 to 12 cheques: dates, amounts that add up to the fils, and each amount in English and Arabic words. Runs in your browser and sends nothing anywhere.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-rent-cheques/">
+<meta property="og:title" content="Dubai rent cheques">
+<meta property="og:description" content="Dates, amounts that add up, and each amount in English and Arabic words. Runs in your browser.">
+<meta property="og:image" content="https://taza-ae.github.io/dubai-rent-cheques/social.png">
+<meta name="theme-color" content="#10305a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#12233a;--muted:#5a6b7e;--line:#dde4ec;--bg:#f4f7fa;--card:#fff;--navy:#10305a;--teal:#0d7f86;--mint:#7fd6c2;--orange:#ef5a2a;--ok:#13795b;--warn:#9a5b00;--chip:#eef3f7;--sel:#10305a;--seltext:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e7eef5;--muted:#9fb1c3;--line:#2a3d52;--bg:#0b1a2c;--card:#112338;--navy:#0a2240;--teal:#5fc7bd;--chip:#18304a;--ok:#4cc79a;--warn:#e4ad55;--sel:#7fd6c2;--seltext:#06202a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Geeza Pro","Noto Naskh Arabic",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--teal)}
+header{background:linear-gradient(180deg,#10305a,#0a4a68);color:#fff;padding:22px 18px 26px}
+.wrap{max-width:860px;margin:0 auto}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{font-weight:800;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.mark span{color:var(--orange)}
+.gh{color:#cfe8ee;font-size:14px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.08;margin:18px 0 4px;letter-spacing:-.01em}
+.ar-title{font-size:clamp(20px,4.6vw,28px);color:var(--mint);font-weight:700;margin:0;text-align:left}
+.lede{color:#d6e9ef;max-width:640px;margin:10px 0 0}
+main{padding:0 14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+.card h2{font-size:19px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.hint{font-weight:400;color:var(--muted)}
+input,select{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+input:focus,select:focus,button:focus-visible,summary:focus-visible{outline:3px solid color-mix(in srgb,var(--teal) 45%,transparent);outline-offset:1px}
+.counts{display:flex;flex-wrap:wrap;gap:6px}
+.counts button{min-width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.counts button[aria-pressed=true]{background:var(--sel);border-color:var(--sel);color:var(--seltext)}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:600;color:var(--teal);padding:6px 0}
+.radios{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px}
+.radios label{display:flex;align-items:center;gap:6px;font-weight:400;margin:0}
+.radios input{width:auto}
+.sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:4px 0 12px}
+.sum b{font-size:22px}
+.okmark{color:var(--ok);font-weight:700;font-size:14px}
+.err{color:#b3261e;font-weight:600}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cheq{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--card) 92%,var(--chip))}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.no{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.amt{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.date{font-weight:600}
+.date small{color:var(--muted);font-weight:400}
+.moved{color:var(--warn);font-size:14px}
+.words{margin-top:8px;display:grid;gap:6px}
+.w{display:flex;gap:8px;align-items:flex-start}
+.w p{margin:0;flex:1}
+.w [lang=ar]{font-size:18px;line-height:1.7}
+.copy{flex:none;border:1px solid var(--line);background:var(--card);color:var(--teal);border-radius:8px;font:inherit;font-size:13px;padding:4px 8px;cursor:pointer;min-height:32px}
+.covers{color:var(--muted);font-size:14px;margin-top:6px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--sel);background:var(--sel);color:var(--seltext);font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;color:var(--teal);border-color:var(--line)}
+.out{margin-top:10px;display:grid;gap:8px}
+.note{background:color-mix(in srgb,var(--orange) 9%,var(--card));border:1px solid color-mix(in srgb,var(--orange) 35%,var(--line));border-radius:12px;padding:12px 14px;font-size:15px}
+.facts{margin:0;padding-left:18px}
+.facts li{margin:8px 0}
+.facts .src{font-size:13px;color:var(--muted)}
+footer{max-width:860px;margin:0 auto;padding:10px 18px 40px;color:var(--muted);font-size:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media print{header,.actions,.copy,details,footer,#words-card,#facts{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="brand"><a class="mark" href="https://taza.ae/">taza<span>.ae</span></a><a class="gh" href="https://github.com/taza-ae/dubai-rent-cheques">Code on GitHub</a></div>
+  <h1>Dubai rent cheques</h1>
+  <p class="ar-title" lang="ar" dir="rtl">شيكات الإيجار في دبي</p>
+  <p class="lede">Split a rent into 1 to 12 cheques: the dates, amounts that add up to the fils, and each amount in English and Arabic words. Everything is worked out on this page; nothing you type leaves your device.</p>
+ </div>
+</header>
+<main class="wrap">
+
+<section class="card" aria-labelledby="h-plan">
+ <h2 id="h-plan">Your tenancy</h2>
+ <div class="grid">
+  <div><label for="rent">Rent for the whole term, AED</label><input id="rent" inputmode="decimal" autocomplete="off" value="120,000"></div>
+  <div><label for="start">Tenancy starts</label><input id="start" type="date"></div>
+ </div>
+ <div style="margin-top:12px">
+  <span id="cheques-label" style="display:block;font-size:14px;font-weight:600;margin-bottom:6px">Number of cheques</span>
+  <div class="counts" role="group" aria-labelledby="cheques-label" id="counts"></div>
+ </div>
+ <details>
+  <summary>More settings</summary>
+  <div class="grid" style="margin-top:10px">
+   <div><label for="term">Term, months</label><input id="term" type="number" min="1" max="24" value="12" inputmode="numeric"></div>
+   <div><label for="deposit">Security deposit, AED <span class="hint">(optional, own row)</span></label><input id="deposit" inputmode="decimal" autocomplete="off" placeholder="0"></div>
+  </div>
+  <div style="margin-top:12px"><label>Weekend dates <span class="hint">(no public holidays: they follow moon sighting)</span></label>
+   <div class="radios">
+    <label><input type="radio" name="weekend" value="keep" checked> keep as they are</label>
+    <label><input type="radio" name="weekend" value="next"> move to the next working day</label>
+    <label><input type="radio" name="weekend" value="previous"> move to the working day before</label>
+   </div></div>
+  <div style="margin-top:12px"><label for="wdays">Weekend days</label>
+   <select id="wdays"><option value="6,7">Saturday and Sunday (UAE federal, banks)</option><option value="5,6,7">Friday to Sunday</option><option value="5,6">Friday and Saturday</option><option value="7">Sunday only</option></select></div>
+  <div style="margin-top:12px"><label>Odd dirhams and fils go on</label>
+   <div class="radios"><label><input type="radio" name="rounding" value="first" checked> the first cheque</label><label><input type="radio" name="rounding" value="last"> the last cheque</label>
+   <label><input type="checkbox" id="whole" checked style="width:auto"> other cheques in whole dirhams</label></div></div>
+  <div style="margin-top:12px"><label>A tenancy that starts on the last day of a month</label>
+   <div class="radios"><label><input type="radio" name="monthend" value="clamp" checked> same day number where it exists (31 Jan, 28 Feb, 31 Mar)</label><label><input type="radio" name="monthend" value="keep"> always the last day</label></div></div>
+  <div style="margin-top:12px"><label>Spelling</label>
+   <div class="radios"><label><input type="radio" name="hundred" value="مائة" checked> <span lang="ar">مائة</span> (UAE laws, most banks)</label><label><input type="radio" name="hundred" value="مئة"> <span lang="ar">مئة</span> (language academies)</label>
+   <label><input type="checkbox" id="useand" checked style="width:auto"> British "one hundred and five"</label></div></div>
+ </details>
+</section>
+
+<section class="card" aria-labelledby="h-res" aria-live="polite">
+ <h2 id="h-res">Cheques</h2>
+ <div id="summary" class="sum"></div>
+ <ol class="list" id="rows"></ol>
+ <div class="actions">
+  <button class="btn" id="dl-csv" type="button">Download CSV</button>
+  <button class="btn" id="dl-ics" type="button">Add to calendar (.ics)</button>
+  <button class="btn alt" id="copy-all" type="button">Copy as text</button>
+  <button class="btn alt" id="share" type="button">Copy link to these settings</button>
+ </div>
+ <p class="note" style="margin-top:14px"><b>Your bank's own rules on writing cheques come first.</b> Follow your cheque book and your bank's instructions on how to write the amount, the date and the payee. This page gives the arithmetic and the words only: it does not fill in, print or picture a cheque.</p>
+</section>
+
+<section class="card" id="words-card" aria-labelledby="h-words">
+ <h2 id="h-words">Any amount in words</h2>
+ <label for="amount">Amount, AED</label><input id="amount" inputmode="decimal" autocomplete="off" value="1,500.50">
+ <div class="out" id="words-out"></div>
+</section>
+
+<section class="card" id="facts" aria-labelledby="h-facts">
+ <h2 id="h-facts">Cheques in Dubai tenancies: what the official texts say</h2>
+ <ol class="facts">
+  <li>Dubai's tenancy law leaves the payment dates to the contract: rent is paid on the dates the landlord and tenant agree. Without an agreement it is paid in four equal instalments a year, each in advance. The law sets no number of cheques. <span class="src">Dubai Law No. 26 of 2007, Art. 12; Dubai Legislation Portal.</span></li>
+  <li>The Dubai Land Department's Ejari guide lists three ways to pay rent: post-dated cheques on the dates in the contract, monthly or quarterly payments by agreement, and bank transfer. <span class="src">DLD, Ejari guide, section 2.</span></li>
+  <li>A cheque cannot be cashed before the date written on it: it is payable on that date. <span class="src">Federal Decree-Law No. 50 of 2022 (Commercial Transactions Law), Art. 648, in force 2 January 2023.</span></li>
+  <li>If the account holds less than the cheque, the bank must pay what is there, give the holder a certificate for the rest, and report it to the Central Bank. <span class="src">Decree-Law 50/2022, Art. 648.</span></li>
+  <li>A cheque must be presented within six months of its date. <span class="src">Decree-Law 50/2022, Art. 649.</span></li>
+  <li>Since 2 January 2022 a cheque returned for lack of funds is not a crime in itself; the old Penal Code articles were repealed. A returned cheque is an "executive instrument": the holder can go straight to enforcement. <span class="src">Federal Decree-Law No. 14 of 2020, Art. 3 and Art. 635 bis; Decree-Law 50/2022, Art. 667.</span></li>
+  <li>Some acts are still crimes: stopping payment in bad faith, closing or emptying the account, signing so the cheque cannot be paid, and forgery or fraud. A case under Arts. 674–675 ends if the cheque is paid. <span class="src">Decree-Law 50/2022, Arts. 674–676 and 684.</span></li>
+  <li>For a returned rent cheque, a landlord can ask the Rental Disputes Centre for a payment order; the cheque return memo and the Ejari contract are among the documents. <span class="src">Rental Disputes Centre, "Register a Writ of Payment".</span></li>
+  <li>The Dubai Land Department also offers monthly rent payment by card inside the Ejari service, if the landlord turns it on. <span class="src">DLD, "Monthly Rent Payment".</span></li>
+ </ol>
+ <p class="hint" style="margin:10px 0 0">Short summaries of official texts, with links in the <a href="https://github.com/taza-ae/dubai-rent-cheques/blob/main/FACTS.md">fact sheet</a>. Not legal advice: read the law itself or ask a lawyer for your case. Deposits, Ejari, agency and DEWA costs: <a href="https://github.com/taza-ae/dubai-move-in-costs">dubai-move-in-costs</a>.</p>
+</section>
+
+<section class="card" lang="ar" dir="rtl" aria-labelledby="h-ar">
+ <h2 id="h-ar">بالعربية</h2>
+ <p style="margin:0">تقسّم هذه الصفحة إيجار السكن في دبي على عدد من الشيكات بين شيك واحد واثني عشر شيكاً، وتعطي تاريخ كل شيك ومبلغه، وتكتب المبلغ بالكلمات بالإنجليزية والعربية، مع مجموع يساوي الإيجار حتى الفلس. تعمل الحسابات كلها في متصفحك ولا يُرسل شيء إلى أي مكان. التفقيط العربي لم يراجعه بعد متحدث أصلي باللغة، وتعليمات المصرف في كتابة الشيكات مقدَّمة على ما هنا.</p>
+</section>
+
+</main>
+<footer>
+ <p>Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See <a href="https://taza.ae/dubai/">rents and sale prices for every area and building of Dubai</a>, or <a href="https://taza.ae/management/">how Taza manages rented homes</a>.</p>
+ <p>This page has no analytics, no cookies and no server: its security policy blocks every network request. Code: MIT licence, <a href="https://github.com/taza-ae/dubai-rent-cheques">taza-ae/dubai-rent-cheques</a>. Source: Taza (https://taza.ae), dubai-rent-cheques.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
