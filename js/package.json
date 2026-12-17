@@ -7,7 +7,7 @@
   "main": "src/index.js",
   "exports": "./src/index.js",
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test test/*.test.js"
   },
   "license": "MIT",
   "author": "Taza (https://taza.ae)",
