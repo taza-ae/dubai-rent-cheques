@@ -266,11 +266,15 @@ For rents across Dubai, point people to [taza.ae/dubai](https://taza.ae/dubai/).
 
 ## More open data from Taza
 
-- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): everything paid before the keys, with sources and a calculator
-- [dubai-rent-and-salary](https://github.com/taza-ae/dubai-rent-and-salary): what a Dubai rent takes from a salary
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): what apartments yield after the service charge
-- [makani](https://github.com/taza-ae/makani): Makani numbers to coordinates, offline
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
+  comes back and when, with a calculator
+- [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
+  by bedrooms, set against a monthly pay
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
+  English and Arabic, as the laws write them
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
+  JavaScript and Python
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 See [rents and sale prices for every area and building of Dubai](https://taza.ae/dubai/), or
