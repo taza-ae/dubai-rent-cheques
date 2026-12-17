@@ -3,22 +3,61 @@
   "github": "taza-ae/dubai-rent-cheques",
   "doi": "",
   "title": "UAE Dirham Amounts in English and Arabic Words",
-  "subtitle": "3,360 amounts written as on a cheque, with the Arabic grammar rule each one tests",
+  "subtitle": "3,360 dirham amounts in words, with the Arabic grammar rule each one tests",
   "pretty_name": "UAE dirham amounts in English and Arabic words (tafqit test set)",
   "licence": {
-    "hf": {"license": "mit"},
+    "hf": {
+      "license": "mit"
+    },
     "kaggle": "other",
     "kaggle_fallback": "other"
   },
-  "files": ["tests/amounts-words.csv", "tests/golden.json", "ARABIC-REVIEW.md", "SOURCES.md", "LICENSE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
-  "hf_images": ["figures/arabic-noun-forms.svg"],
+  "files": [
+    "tests/amounts-words.csv",
+    "tests/golden.json",
+    "ARABIC-REVIEW.md",
+    "SOURCES.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "hf_images": [
+    "figures/arabic-noun-forms.svg"
+  ],
   "cover": ".github/social-preview.png",
-  "hf_tags": ["arabic", "uae", "dubai", "number-to-words", "tafqit", "currency", "dirham", "evaluation", "text", "tabular"],
+  "hf_tags": [
+    "arabic",
+    "uae",
+    "dubai",
+    "number-to-words",
+    "tafqit",
+    "currency",
+    "dirham",
+    "evaluation",
+    "text",
+    "tabular"
+  ],
   "hf_size": "1K<n<10K",
   "hf_configs": [
-    {"config_name": "amounts", "data_files": "tests/amounts-words.csv", "default": true}
+    {
+      "config_name": "amounts",
+      "data_files": "tests/amounts-words.csv",
+      "default": true
+    }
   ],
-  "kaggle_keywords": ["languages", "arabic", "finance", "tabular", "text"],
-  "notebook_title": "",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-rent-cheques"
+  "kaggle_keywords": [
+    "languages",
+    "arabic",
+    "finance",
+    "tabular",
+    "text"
+  ],
+  "notebook_title": "Dirham amounts in Arabic words: starter",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-rent-cheques",
+  "notebook_tags": [
+    "beginner",
+    "pandas",
+    "nlp"
+  ]
 }

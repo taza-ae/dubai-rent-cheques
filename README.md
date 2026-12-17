@@ -8,6 +8,10 @@ Give a rent, a start date and a number of cheques (1 to 12); get the dates, amou
 each amount in English and Arabic words, with CSV and calendar export. Python and JavaScript, no dependencies, the
 same answers in both. Plus a test file of 3,360 amounts in words that anyone can use to check their own library.
 
+> **The Arabic has not yet been read by a native speaker.** It follows published grammar and UAE examples, each rule
+> with its source ([SOURCES.md](SOURCES.md)), but check it with your bank or a native speaker before you copy it onto a
+> real cheque. The cases to check are in [ARABIC-REVIEW.md](ARABIC-REVIEW.md).
+
 **Dubai's tenancy law sets no number of rent cheques:** Article 12 of Law No. 26 of 2007 leaves the payment dates
 to the contract, and only when there is no agreement is the rent paid in four equal instalments a year, in advance
 ([Dubai Legislation Portal](https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.pdf), read December 2026).

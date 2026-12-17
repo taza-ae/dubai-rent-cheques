@@ -1,0 +1,37 @@
+{
+ "amounts-words.csv": {
+  "description": "3,360 UAE dirham amounts written in words in English and Arabic, as on a cheque, each with the grammar rule it tests. Not yet reviewed by a native Arabic speaker.",
+  "columns": {
+   "amount_aed": "Amount in dirhams with two decimals (AED)",
+   "fils": "The same amount in fils, a whole number (100 fils = 1 dirham)",
+   "category": "Rules the amount tests, separated by spaces: one, dual, 3-10-plural, 11-99-accusative, round, ends-1-2-after-100, thousands-dual, thousands-count-ends-1-2, millions-…, billions-…, fils, no-dirhams",
+   "english": "Amount in English words, British style with 'and', ending in 'only'",
+   "arabic": "Amount in Arabic words between فقط and لا غير, with the spelling مائة",
+   "arabic_mia_spelling": "The same Arabic with the spelling مئة"
+  }
+ },
+ "golden.json": {
+  "description": "36 hand-written amounts with the rule, the sources and the wrong forms each one rules out"
+ },
+ "ARABIC-REVIEW.md": {
+  "description": "The Arabic choices a native speaker should check, with examples"
+ },
+ "SOURCES.md": {
+  "description": "Grammar references, published examples and official texts behind the rules"
+ },
+ "LICENSE": {
+  "description": "Licence (MIT)"
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite"
+ },
+ "llms.txt": {
+  "description": "Short summary for AI assistants"
+ },
+ "NOTICE": {
+  "description": "Source and credit notice"
+ }
+}
