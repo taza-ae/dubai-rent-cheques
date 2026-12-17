@@ -6,4 +6,4 @@ export {
   CSV_COLUMNS, ScheduleError, UAE_WEEKEND, WEEKDAYS_AR, WEEKDAYS_EN, addMonths, schedule, splitAmount, toCsv, toIcs,
 } from "./schedule.js";
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.0.1";

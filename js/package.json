@@ -1,6 +1,6 @@
 {
   "name": "dubai-rent-cheques",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Dubai rent cheque schedules and UAE dirham amounts in English and Arabic words. Not published to npm: use it from this repository.",
   "type": "module",

@@ -229,8 +229,9 @@ policy blocks every network request. The settings live only in the part of the a
 
 ## Also on
 
-The test set as a dataset on Hugging Face and Kaggle (prepared, see `.github/editions/`). Not on npm or PyPI: use
-it from this repository.
+The test set as a dataset: [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-cheques) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-rent-cheques).
+Not on npm or PyPI: use it from this repository.
 
 ## How to cite
 
@@ -239,7 +240,7 @@ it from this repository.
   author  = {{Taza}},
   title   = {dubai-rent-cheques: Dubai rent cheque dates, amounts and words in English and Arabic},
   url     = {https://github.com/taza-ae/dubai-rent-cheques},
-  version = {1.0.0},
+  version = {1.0.1},
   license = {MIT}
 }
 ```

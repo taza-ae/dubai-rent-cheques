@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-17)
+
+- First release archived on Zenodo, with a DOI. No change in the code or the test files.
+
 ## 1.0.0 (2026-12-17)
 
 - Rent cheque schedule in Python and JavaScript: 1 to 12 cheques, terms of 1 to 24 months, exact sums, month ends,

@@ -1,9 +1,51 @@
 {
   "title": "dubai-rent-cheques: Dubai rent cheque dates, amounts and words in English and Arabic",
-  "description": "Python and JavaScript libraries with identical output that split a Dubai rent into 1 to 12 cheques with exact amounts and write UAE dirham amounts in English and Arabic words, plus a 3,360-amount test file for other libraries and sourced facts on cheques in UAE tenancies. The Arabic is not yet reviewed by a native speaker. Source: Taza (https://taza.ae), dubai-rent-cheques.",
+  "description": "<p>Python and JavaScript libraries with identical output that split a Dubai rent into 1 to 12 cheques with exact amounts and write UAE dirham amounts in English and Arabic words, plus a 3,360-amount test file for other libraries and sourced facts on cheques in UAE tenancies. The Arabic is not yet reviewed by a native speaker. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, dubai-rent-cheques.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "upload_type": "software",
-  "creators": [{"name": "Taza"}],
-  "license": "MIT",
-  "keywords": ["Dubai", "UAE", "rent", "cheque", "dirham", "Arabic", "tafqit", "amount in words", "number to words"],
-  "related_identifiers": [{"identifier": "https://taza.ae/", "relation": "isSupplementTo", "scheme": "url"}]
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "rent",
+    "cheque",
+    "dirham",
+    "Arabic",
+    "tafqit",
+    "amount in words",
+    "number to words"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza-ae.github.io/dubai-rent-cheques/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-rent-cheques",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-rent-cheques",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng"
 }

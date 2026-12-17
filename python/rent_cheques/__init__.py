@@ -8,7 +8,7 @@ from .words import (AmountError, MAX_FILS, format_aed, number_ar, number_en, to_
 from .schedule import (UAE_WEEKEND, ScheduleError, add_months, schedule, split_amount,
                        to_csv, to_ics)
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 __all__ = ["AmountError", "MAX_FILS", "ScheduleError", "UAE_WEEKEND", "add_months",
            "format_aed", "number_ar", "number_en", "schedule", "split_amount", "to_csv",
