@@ -1,7 +1,7 @@
 {
   "name": "dubai-rent-cheques",
   "github": "taza-ae/dubai-rent-cheques",
-  "doi": "",
+  "doi": "10.5281/zenodo.25319427",
   "title": "UAE Dirham Amounts in English and Arabic Words",
   "subtitle": "3,360 dirham amounts in words, with the Arabic grammar rule each one tests",
   "pretty_name": "UAE dirham amounts in English and Arabic words (tafqit test set)",

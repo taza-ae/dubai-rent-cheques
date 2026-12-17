@@ -16,6 +16,7 @@ version: "1.0.1"
 date-released: "2026-12-17"
 url: "https://github.com/taza-ae/dubai-rent-cheques"
 repository-code: "https://github.com/taza-ae/dubai-rent-cheques"
+doi: "10.5281/zenodo.25319427"
 license: MIT
 keywords:
   - Dubai

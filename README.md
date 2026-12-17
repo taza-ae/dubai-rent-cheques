@@ -4,6 +4,8 @@
 
 # dubai-rent-cheques: Dubai rent cheque dates, amounts and words in English and Arabic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319427.svg)](https://doi.org/10.5281/zenodo.25319427)
+
 Give a rent, a start date and a number of cheques (1 to 12); get the dates, amounts that add up to the fils, and
 each amount in English and Arabic words, with CSV and calendar export. Python and JavaScript, no dependencies, the
 same answers in both. Plus a test file of 3,360 amounts in words that anyone can use to check their own library.
@@ -229,7 +231,7 @@ policy blocks every network request. The settings live only in the part of the a
 
 ## Also on
 
-The test set as a dataset: [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-cheques) ·
+This repository: [Zenodo](https://doi.org/10.5281/zenodo.25319427). The test set as a dataset: [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-cheques) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-rent-cheques).
 Not on npm or PyPI: use it from this repository.
 
@@ -240,6 +242,7 @@ Not on npm or PyPI: use it from this repository.
   author  = {{Taza}},
   title   = {dubai-rent-cheques: Dubai rent cheque dates, amounts and words in English and Arabic},
   url     = {https://github.com/taza-ae/dubai-rent-cheques},
+  doi     = {10.5281/zenodo.25319427},
   version = {1.0.1},
   license = {MIT}
 }
