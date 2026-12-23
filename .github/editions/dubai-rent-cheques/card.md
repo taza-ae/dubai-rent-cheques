@@ -24,7 +24,7 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}).
 | File | What it holds |
 |---|---|
 | `amounts-words.csv` | `amount_aed`, `fils`, `category` (the rule: dual, 3-10-plural, 11-99-accusative, ends-1-2-after-100, thousands-dual…), `english`, `arabic`, `arabic_mia_spelling` |
-| `golden.json` | 36 hand-written cases, each with its rule, grammar sources and the wrong forms other tools print |
+| `golden.json` | 36 hand-written cases, each with its rule and grammar sources; 17 also list the wrong forms other tools print |
 | `ARABIC-REVIEW.md` | The choices a native speaker should check |
 | `SOURCES.md` | Grammar references and UAE official usage behind every rule |
 

@@ -11,7 +11,7 @@
   }
  },
  "golden.json": {
-  "description": "36 hand-written amounts with the rule, the sources and the wrong forms each one rules out"
+  "description": "36 hand-written amounts with the rule and the sources; 17 also list the wrong forms they rule out"
  },
  "ARABIC-REVIEW.md": {
   "description": "The Arabic choices a native speaker should check, with examples"

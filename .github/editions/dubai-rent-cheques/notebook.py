@@ -62,7 +62,7 @@ wrong[["amount_aed", "category", "arabic", "theirs"]].head(10)
 # %% [markdown]
 # ## Hand-written cases with sources
 #
-# `golden.json` holds 36 amounts written by hand, each with its rule, the grammar sources and the wrong forms it rules out.
+# `golden.json` holds 36 amounts written by hand, each with its rule and the grammar sources; 17 also list the wrong forms they rule out.
 
 # %%
 golden = json.load(open(path("golden.json"), encoding="utf-8"))

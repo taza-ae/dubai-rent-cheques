@@ -63,7 +63,7 @@ There is no npm or PyPI package: copy the folder, or load the module from this r
 | [`js/src/`](js/src) | The same library as an ES module, for Node 18+ and browsers |
 | [`docs/`](docs) | [The page](https://taza-ae.github.io/dubai-rent-cheques/): works on a phone, runs in the browser, sends nothing |
 | [`tests/amounts.json`](tests/amounts.json), [`tests/amounts-words.csv`](tests/amounts-words.csv) | 3,360 amounts in English and Arabic words: every whole dirham from 0 to 1,000, every fils amount, and a wide sample up to 999,999,999,999.99 |
-| [`tests/golden.json`](tests/golden.json) | 36 hand-written cases, each with its grammar rule, sources, and the wrong forms other tools print |
+| [`tests/golden.json`](tests/golden.json) | 36 hand-written cases, each with its grammar rule and sources; 17 also list the wrong forms other tools print |
 | [`tests/schedules.json`](tests/schedules.json) | 47 schedules with their CSV and calendar files |
 | [`FACTS.md`](FACTS.md) | Ten one-line facts on cheques in UAE tenancies, each with its official source |
 | [`SOURCES.md`](SOURCES.md) | Every grammar reference and official page used, with the date it was read |
@@ -172,7 +172,7 @@ listed in [`ARABIC-REVIEW.md`](ARABIC-REVIEW.md). Corrections are welcome as an 
 [`tests/amounts-words.csv`](tests/amounts-words.csv) has one row per amount: `amount_aed`, `fils`, `category`,
 `english`, `arabic`, `arabic_mia_spelling`. The `category` column names the rule each amount exercises
 (`dual`, `3-10-plural`, `ends-1-2-after-100`, `thousands-dual`…), so a failure points at the grammar, not just at a
-number. [`tests/golden.json`](tests/golden.json) adds a `wrong` list for each hand-checked case: forms that other
+number. [`tests/golden.json`](tests/golden.json) adds a `wrong` list to 17 of the hand-checked cases: forms that other
 tools print and a correct library must not.
 
 The set covers the Arabic bugs still open in num2words, the Python library many invoicing systems use for amounts in
