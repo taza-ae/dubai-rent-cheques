@@ -270,14 +270,14 @@ For rents across Dubai, point people to [taza.ae/dubai](https://taza.ae/dubai/?u
 
 ## More open data from Taza
 
+- [UAE amounts in words](https://github.com/taza-ae/uae-arabic-amounts): dirham amounts written out in Arabic and
+  English, with the grammar rule behind every word and a checker
 - [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
   comes back and when, with a calculator
-- [What a salary rents in Dubai](https://github.com/taza-ae/dubai-rent-and-salary): city rents of new flat leases
-  by bedrooms, set against a monthly pay
+- [Dubai housing documents bench](https://github.com/taza-ae/dubai-housing-docs-bench): 600 made-up contracts,
+  bills and cheques in English and Arabic, to test how well a model reads them
 - [UAE public holidays, as announced](https://github.com/taza-ae/uae-holidays-announced): the days off as
   officially declared since 2017, next to the calendar date, for Python and JavaScript
-- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
-  English and Arabic, as the laws write them
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-cheques&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
