@@ -35,6 +35,12 @@ Arabic grammar references and UAE official usage (see `SOURCES.md`): number-noun
 construct (ألفا درهم), plural after 3–10, accusative after 11–99, «مائة ألف وألف» for 101,000. **The Arabic has not
 yet been reviewed by a native speaker.**
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
 ## Credit
 
 `{{CREDIT}}` · MIT licence.
